@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "demand_compass": "./src/demand_compass/studio.py:graph"
+  },
+  "env": ".env"
+}

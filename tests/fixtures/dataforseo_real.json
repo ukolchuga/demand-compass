@@ -1,0 +1,125 @@
+{
+  "tasks": [
+    {
+      "status_code": 20000,
+      "result": [
+        {
+          "items": [
+            {
+              "keyword": "habit tracker",
+              "keyword_info": {
+                "monthly_searches": [
+                  {
+                    "year": 2018,
+                    "month": 10,
+                    "search_volume": 14800
+                  },
+                  {
+                    "year": 2018,
+                    "month": 11,
+                    "search_volume": 9900
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 33100
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 14800
+                  },
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 14800
+                  },
+                  {
+                    "year": 2026,
+                    "month": 4,
+                    "search_volume": 14800
+                  }
+                ]
+              }
+            },
+            {
+              "keyword": "meditation app",
+              "keyword_info": {
+                "monthly_searches": [
+                  {
+                    "year": 2018,
+                    "month": 10,
+                    "search_volume": 33100
+                  },
+                  {
+                    "year": 2018,
+                    "month": 11,
+                    "search_volume": 27100
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 60500
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 33100
+                  },
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 49500
+                  },
+                  {
+                    "year": 2026,
+                    "month": 4,
+                    "search_volume": 33100
+                  }
+                ]
+              }
+            },
+            {
+              "keyword": "sleep tracker",
+              "keyword_info": {
+                "monthly_searches": [
+                  {
+                    "year": 2018,
+                    "month": 10,
+                    "search_volume": 22200
+                  },
+                  {
+                    "year": 2018,
+                    "month": 11,
+                    "search_volume": 12100
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 14800
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 9900
+                  },
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 12100
+                  },
+                  {
+                    "year": 2026,
+                    "month": 4,
+                    "search_volume": 9900
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "version": "0.1.20260525"
+}

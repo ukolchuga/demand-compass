@@ -1,0 +1,76 @@
+[project]
+name = "demand-compass"
+version = "0.1.0"
+description = "Idea in -> ranked markets out: forecast demand waves (Sybilion) against supply saturation."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "langgraph>=0.2.0",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "httpx>=0.27",
+    "anthropic[bedrock]>=0.39",
+    "typer>=0.12",
+    "rich>=13.7",
+    "numpy>=1.26",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "mangum>=0.18",
+    "sse-starlette>=2.1",
+]
+
+[project.scripts]
+compass = "demand_compass.cli:app"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+    "respx>=0.21",
+    "ruff>=0.6",
+    "mypy>=1.11",
+    "langgraph-cli[inmem]>=0.4.27",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/demand_compass"]
+# Ship the no-build web assets inside the wheel/container so the Lambda's
+# StaticFiles mount and /api/report/demo work at runtime (these are data files,
+# not Python modules, so hatchling needs to be told to include them).
+artifacts = [
+    "src/demand_compass/web/frontend/*",
+    "src/demand_compass/web/demo_report.json",
+]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/demand_compass/web/frontend" = "demand_compass/web/frontend"
+"src/demand_compass/web/demo_report.json" = "demand_compass/web/demo_report.json"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "TC"]
+ignore = ["E501", "B008"]  # E501: formatter owns wrapping; B008: typer uses calls in defaults
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E402"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.mypy]
+python_version = "3.12"
+plugins = ["pydantic.mypy"]
+ignore_missing_imports = true
+warn_unused_ignores = false
+check_untyped_defs = true

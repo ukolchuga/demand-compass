@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demand Compass</title>
+    <meta
+      name="description"
+      content="Demand Compass — an agentic market-timing engine. Decompose an app idea, forecast demand, and rank markets."
+    />
+    <!-- uPlot (v1.6.31): vendored locally so the SPA is self-contained — no runtime
+         CDN dependency (works offline, behind proxies/CSP, and on the Lambda). -->
+    <link rel="stylesheet" href="./vendor/uPlot.min.css" />
+    <script src="./vendor/uPlot.iife.min.js"></script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- ============================ HEADER ============================ -->
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6" />
+              <path
+                d="M12 4.5 14 11l6.5 1-6.5 1L12 19.5 10 13l-6.5-1L10 11 12 4.5Z"
+                fill="currentColor"
+                opacity="0.85"
+              />
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1>Demand Compass</h1>
+            <p class="brand-sub" id="provider-line">agentic market-timing engine</p>
+          </div>
+        </div>
+        <div class="topbar-meta" id="topbar-meta"></div>
+      </header>
+
+      <!-- ============================ CONTROLS ============================ -->
+      <section class="controls">
+        <div class="idea-field">
+          <input
+            id="idea-input"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Describe an app idea — e.g. a habit tracking and meditation app"
+            value="a habit tracking and meditation app"
+          />
+        </div>
+        <div class="btn-row">
+          <button id="btn-run" class="btn btn-primary" type="button">
+            <span class="btn-dot"></span> Run (live)
+          </button>
+          <button id="btn-decompose" class="btn" type="button">
+            Decompose <span class="chip chip-ghost">Bedrock</span>
+          </button>
+          <button id="btn-demo" class="btn btn-ghost" type="button">Replay demo</button>
+        </div>
+        <div id="status-pill" class="status-pill idle">idle</div>
+      </section>
+
+      <!-- =================== v1 DEMAND-ONLY BANNER =================== -->
+      <div class="v1-banner" role="note">
+        <span class="v1-icon" aria-hidden="true">⚠</span>
+        <div>
+          <strong>v1 demand-only.</strong>
+          Supply is stubbed at a neutral 0.5 — verdicts reflect the demand signal
+          alone. Driver attributions are exploratory and low-confidence.
+        </div>
+      </div>
+
+      <!-- ============================ MAIN GRID ============================ -->
+      <main class="layout">
+        <!-- ----- LEFT: agentic pipeline timeline ----- -->
+        <aside class="panel timeline-panel">
+          <div class="panel-head">
+            <h2>Agentic pipeline</h2>
+            <span class="panel-sub">7 stages</span>
+          </div>
+          <ol class="timeline" id="timeline"></ol>
+        </aside>
+
+        <!-- ----- RIGHT: results ----- -->
+        <section class="panel results-panel">
+          <div class="panel-head">
+            <h2>Ranked markets</h2>
+            <span class="panel-sub" id="results-sub">awaiting run</span>
+          </div>
+          <div id="results" class="results"></div>
+          <div id="results-empty" class="empty-state">
+            <div class="empty-orb" aria-hidden="true"></div>
+            <p>
+              Run the pipeline, decompose an idea on Bedrock, or replay the demo to
+              see ranked markets with demand trajectories and verdicts.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span
+          >Same-origin <code>/api</code> &middot; live SSE on
+          <code>compass serve</code>, buffered on Lambda</span
+        >
+      </footer>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

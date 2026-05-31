@@ -1,0 +1,93 @@
+[
+  {
+    "inputUrlOrTerm": "ai journal",
+    "searchTerm": "ai journal",
+    "interestOverTime_timelineData": [
+      {
+        "time": "1072915200",
+        "formattedTime": "Jan 2004",
+        "formattedAxisTime": "Jan 1, 2004",
+        "value": [
+          0
+        ],
+        "hasData": [
+          false
+        ],
+        "formattedValue": [
+          "0"
+        ]
+      },
+      {
+        "time": "1075593600",
+        "formattedTime": "Feb 2004",
+        "formattedAxisTime": "Feb 1, 2004",
+        "value": [
+          0
+        ],
+        "hasData": [
+          false
+        ],
+        "formattedValue": [
+          "0"
+        ]
+      },
+      {
+        "time": "1554076800",
+        "formattedTime": "Apr 2019",
+        "formattedAxisTime": "Apr 1, 2019",
+        "value": [
+          1
+        ],
+        "hasData": [
+          true
+        ],
+        "formattedValue": [
+          "1"
+        ]
+      },
+      {
+        "time": "1651363200",
+        "formattedTime": "May 2022",
+        "formattedAxisTime": "May 1, 2022",
+        "value": [
+          1
+        ],
+        "hasData": [
+          true
+        ],
+        "formattedValue": [
+          "1"
+        ]
+      },
+      {
+        "time": "1672531200",
+        "formattedTime": "Jan 2023",
+        "formattedAxisTime": "Jan 1, 2023",
+        "value": [
+          1
+        ],
+        "hasData": [
+          true
+        ],
+        "formattedValue": [
+          "1"
+        ]
+      },
+      {
+        "time": "1675209600",
+        "formattedTime": "Feb 2023",
+        "formattedAxisTime": "Feb 1, 2023",
+        "value": [
+          1
+        ],
+        "hasData": [
+          true
+        ],
+        "formattedValue": [
+          "1"
+        ]
+      }
+    ],
+    "interestOverTime_averages": []
+  }
+]

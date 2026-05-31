@@ -1,0 +1,24 @@
+{
+  "data": {
+    "a5a04874-9a4a-f9a0-b163-8aebd92a5b09": {
+      "driver_name": "Services - United States of America",
+      "direction": {"overall": {"max": 0.742106, "mean": 0.742106, "min": 0.742106}},
+      "importance": {
+        "horizon_1": {"6.0": 100.0},
+        "overall": {"max": 100.0, "mean": 100.0, "min": 100.0}
+      },
+      "pearson_correlation": {"overall": {"max": 0.742106, "mean": 0.719372, "min": 0.703526}}
+    },
+    "47dc22e4-691b-8f55-465b-00e4ee87fd7f": {
+      "driver_name": "CPI by category",
+      "importance": {"overall": {"max": 70.024996, "mean": 70.024996, "min": 70.024996}},
+      "pearson_correlation": {"overall": {"max": 0.461671, "mean": 0.450365, "min": 0.436277}}
+    },
+    "5310f7a8-d9eb-0c99-e8b6-e0f82b16fa58": {
+      "driver_name": "Energy - United States of America",
+      "importance": {"overall": {"max": 0.0, "mean": 0.0, "min": 0.0}},
+      "pearson_correlation": {"overall": {"max": 0.586673, "mean": 0.535759, "min": 0.493239}}
+    }
+  },
+  "version": "1.1"
+}
