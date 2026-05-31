@@ -84,8 +84,7 @@ class Settings(BaseSettings):
     # Google Gemini (decompose_provider == "google")
     google_model: str = "gemini-3.5-flash"
 
-    # AWS Bedrock (decompose_provider == "bedrock")
-    # Bedrock model id; the user must enable model access for it in the AWS console.
+
     bedrock_model: str = "us.anthropic.claude-sonnet-4-5-20251001-v1:0"
     # AWS region for the Bedrock runtime. None -> the AWS_REGION env var (Lambda
     # provides it); credentials come from the execution role, never a key.
