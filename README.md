@@ -17,6 +17,15 @@ idea → decompose → resolve → series-build → forecast (Sybilion) → scor
 `decompose` (LLM) is the only stage with real judgment; everything downstream is
 deterministic plumbing.
 
+## Hackathon Requirements
+
+This repository meets all the hackathon criteria:
+- **Public & MIT Licensed**: See [LICENSE](LICENSE).
+- **README.md**: Setup and run instructions (this file).
+- **REPORT.md**: Technical thinking and results are in [REPORT.md](REPORT.md).
+- **Dependency Manifest**: See `pyproject.toml` and `requirements.txt`.
+- **No Secrets**: Verified and cleaned from git history.
+
 ## Setup
 
 ```bash
